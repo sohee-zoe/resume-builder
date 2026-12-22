@@ -1,10 +1,12 @@
 /* 오프라인 캐시 — 앱 셸만 담는다. 이력서 내용은 localStorage에 있다. */
 
-const CACHE = 'resume-builder-v6';
+const CACHE = 'resume-builder-v7';
 const SHELL = [
   './',
   './index.html',
   './app.js',
+  './drawing.js',
+  './drawing.css',
   './default-data.json',
   './manifest.webmanifest',
   './icon.svg',
